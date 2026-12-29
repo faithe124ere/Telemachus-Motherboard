@@ -2549,6 +2549,17 @@
 				)
 			)
 		)
+		(property "JLCPCB Part #" "C25804"
+			(at 212.09 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "91cc6774-022a-4208-9099-a7422498da68")
 		)
@@ -2621,6 +2632,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 222.25 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C1691"
 			(at 222.25 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -2808,6 +2830,17 @@
 				)
 			)
 		)
+		(property "JLCPCB Part #" "C25804"
+			(at 218.44 138.43 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "45fd5ddb-b8a6-4c52-816e-0202260dd176")
 		)
@@ -2880,6 +2913,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 74.93 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C1691"
 			(at 74.93 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -3051,6 +3095,17 @@
 				)
 			)
 		)
+		(property "JLCPCB Part #" "C5674"
+			(at 181.61 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "21d4e3c2-fdf7-45a9-8277-d32022af1c72")
 		)
@@ -3121,6 +3176,17 @@
 			)
 		)
 		(property "Description" "Micro SD Card Socket"
+			(at 248.92 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C164170"
 			(at 248.92 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -3234,6 +3300,17 @@
 				)
 			)
 		)
+		(property "JLCPCB Part #" "C25804"
+			(at 219.71 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "019e8bcc-6d72-4013-a4d7-583deedd309f")
 		)
@@ -3306,6 +3383,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 168.91 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C5674"
 			(at 168.91 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -3398,6 +3486,17 @@
 				)
 			)
 		)
+		(property "JLCPCB Part #" "C1711"
+			(at 166.37 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6021e139-d7c3-40a5-b8ad-ac99b4654ef4")
 		)
@@ -3470,6 +3569,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 179.07 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C5674"
 			(at 179.07 127 0)
 			(hide yes)
 			(show_name no)
@@ -3631,6 +3741,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 215.9 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C49678"
 			(at 215.9 130.81 0)
 			(hide yes)
 			(show_name no)
